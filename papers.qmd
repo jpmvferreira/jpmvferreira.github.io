@@ -9,10 +9,10 @@ listing:
   contents:
     - title: Electromagnetic duality degeneracy in dynamical black hole mergers
       authors: <b>J. Ferreira</b>, Gabriele Bozzola, Carlos Herdeiro, Vasileios Paschalidis, Miguel Zilhão
-      journal: pre-print
+      journal: Physical Review D
       arxiv: https://arxiv.org/abs/2605.20493
       inspire: https://inspirehep.net/literature/3158151
-      #doi:
+      doi: https://doi.org/10.1103/9lfq-633s
       github: https://github.com/jpmvferreira/dual-collision
 
     - title: Spontaneous spherical symmetry breaking of black holes with resonant hair
